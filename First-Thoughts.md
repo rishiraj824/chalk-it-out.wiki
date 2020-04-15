@@ -16,6 +16,20 @@ Pointers:
 
 * We may not always have a vectorized representation, but possibly a rasterized image (photograph or so), can we pull in the raster images and use them in context as well? Create meaning/make sense from raster images?
 
+* Are there stock libraries of content which can be easily re-used to explain concepts better?
+
+* Good course material is separated from the content production aspect of good coursework.
+
+* Can we note down a few reference sites where good coursework material is there?
+
+### Things to think about
+
+* It's not participatory. How do we bring interactivity into course-work?
+
+* Why is adult learning not a hot area yet and has not innovated in presentation of content, unlike K-12?
+
+* Why is learning not bite-sized, networked and participatory?
+
 ***
 
 Solution:
