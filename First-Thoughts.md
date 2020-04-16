@@ -2,7 +2,7 @@ Welcome to the chalk-it-out wiki!
 
 ***
 
-Pointers:
+### Pointers
 
 * Content for education is created using PPT Makers/Google Slides. This often lacks specialized artwork/elements to help them explain their concepts better. And hence all lectures look similar because of various reasons. 
 
@@ -32,7 +32,7 @@ Pointers:
 
 ***
 
-Solution:
+### Solution
 * Library of low fidelity illustrations / outline art / vector art
 * Generative Vector Artwork from hand-drawn elements or digital canvas drawings
 * Shape / Object Recognition Algorithms
