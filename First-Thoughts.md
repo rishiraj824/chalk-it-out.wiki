@@ -33,6 +33,13 @@ Pointers:
 ***
 
 Solution:
+* Library of low fidelity illustrations / outline art / vector art
+* Generative Vector Artwork from hand-drawn elements or digital canvas drawings
+* Shape / Object Recognition Algorithms
+* Generative Motion Libraries
+* Sketched Backgrounds, Object Artwork Library
+* Canvas in which u can do low fidelity artwork of concepts
+* Slide - by - Slide Assembly
 * Sketch/Shape Recognition
 * Find an easier way to integrate content creation from a hand drawing to a digital drawing. Shoot > Upload > Canvas (Digitize)
 * A mobile-friendly drawing board
