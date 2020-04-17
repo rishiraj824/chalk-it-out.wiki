@@ -12,7 +12,28 @@
 - Doubts could be related to the ongoing concept in the lecture/it could also be something related to the assignment.
 - A question asked by the Professor is answered via polls (Hand Raise feature on Zoom) or through audio or could also be typed on the chat.
 
+~ Break of 10-15mins ~
+
 ### Post Lecture - 
 - Professor does a live demo of the algorithm he taught by sharing his IDE, (Note: this is very specific to a CS course I'm talking about, this experience could differ for other people). The main idea is that a live demonstration of a concept taught during the class could happen at this point.
 
 It ends with what the next lecture will be about and then a goodbye. The Ipad document where the professor was writing was then converted into a PDF and uploaded in our dashboard.
+
+## How an offline lecture is like?
+
+### Pre Lecture
+- Lecture starts at X PM, students come in at various times
+- Greets the students, and starts right away
+- Recap of the previous lecture/Past concepts in brief/Important announcements for the class, written down on the notepad he has projected.
+
+### Lecture
+- Doubts and questions by students are asked directly via a hand raise.
+- A question asked by the Professor is answered via raising a hand.
+
+~ Break of 10-15mins ~
+
+### Post Lecture
+- The live demo is shared on the projector.
+- Students open their laptops and type it out with the Professor
+
+It ends in the same way as above.
