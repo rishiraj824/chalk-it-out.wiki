@@ -5,7 +5,8 @@ Digital e-learning Platforms
 There are many course content creators which allow you to make
 - Video Courses
 - Slide/PPT Based Courses
-- Courses created with Digital Pen/Pencils on Ipad notebooks.
+- Courses created with Digital Pen/Pencils on IPAD notebooks
 
 Digital course creation platform
 - Blackboard.com for K-12
+- Teachable.com (like a Shopify.com but for courses)
