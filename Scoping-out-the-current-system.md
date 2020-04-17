@@ -10,3 +10,4 @@ There are many course content creators which allow you to make
 Digital course creation platform
 - Blackboard.com for K-12
 - Teachable.com (like a Shopify.com but for courses)
+- Podia, https://www.podia.com/, similar to Teachable
