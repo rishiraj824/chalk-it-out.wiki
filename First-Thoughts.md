@@ -45,6 +45,8 @@ Welcome to the chalk-it-out wiki!
 * A mobile-friendly drawing board
   * Allows touch/hand-drawing
   * Exports the drawing into a widely accepted graphics format.
+* Live Lectures
+  *  Say before the start of a new lecture if you got the summary of the previous lecture recommended by the platform itself which the students can watch. Currently, a professor brings out the previous notebook or draws out those concepts again.
 
 ### Some existing tools which do recognition and suggestions,
 * Objects - https://www.autodraw.com/
